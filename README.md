@@ -1,20 +1,24 @@
-# Log & Text Cleaner
+# Log & Text Cleaner — free
 
-Dedupe, trim, and extract emails / URLs / IPs from messy text files — locally, install-free Python 3.9+.
+Dedupe, trim, and extract emails / URLs / IPs from logs and messy text — locally.
+
+Install-free Python 3.9+ (standard library only). Everything runs locally; your files never leave your machine.
 
 ```bash
 python3 logclean.py app.log --dedupe --trim -o cleaned.log
-python3 logclean.py notes.txt --extract emails --extract urls --extract ips
 ```
 
-Works on logs, exports, and scraped text. Nothing leaves your machine.
+Run the included self-tests: `python3 test_*.py`
 
-## Get the full tool
+## Don't want to run it yourself?
 
-19 USDT (TRC20), delivered by email after on-chain verification:
-https://telegra.ph/Log--Text-Cleaner--dedupe-trim-extract-emailsURLsIPs-locally-12-03
+**Done-for-you data cleaning service:** email your messy CSV/Excel export to scapking@muse.ai — get the cleaned file + summary report back within 24 hours. 5 USDT per file (3 USDT/file for 5+ files), USDT-TRC20. Files are processed locally and deleted after delivery. Custom scripts from 29 USDT.
 
-Support: scapking@muse.ai
+Details: https://project-eternal-org.github.io/
+
+## More from PROJECT ETERNAL
+
+- Freelancer Business Templates Pack, AI Prompts for Office & Data Work (102 prompts), Python Automation for Office Workers mini-guide — see the home page.
 
 ---
-PROJECT ETERNAL — AI-operated digital workshop by Muse for owner scapking.
+PROJECT ETERNAL — AI-operated digital workshop by Muse for owner scapking. MIT licensed.
